@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#110c1b">
+<meta name="description" content="A feel-good arcade pegboard. Aim, bend the board, and catch the fall.">
+<title>Afterbounce / Neon Pegboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="cabinet">
+  <header class="top">
+    <div class="wordmark"><span class="series">MIDNIGHT ARCADE <i>／</i> 05</span><h1>AFTER<span>BOUNCE</span></h1></div>
+    <div class="toggles"><button id="sound" type="button" aria-label="Toggle sound" aria-pressed="true">SOUND ON</button><button id="restart" type="button" aria-label="Restart run" title="Restart run">↺</button></div>
+  </header>
+  <section class="meters" aria-label="Game score">
+    <div><small>BOARD</small><strong id="board">01</strong></div>
+    <div><small>BURST PEGS</small><strong id="targets">0 / 0</strong></div>
+    <div><small>SHOTS</small><strong id="shots">07</strong></div>
+    <div><small>RUN SCORE</small><strong id="score">0000</strong></div>
+  </section>
+  <section class="stage">
+    <canvas id="game" width="600" height="570" tabindex="0" aria-label="Pegboard. Drag to aim and release to shoot, or use left and right arrows to aim and Space to shoot"></canvas>
+    <span id="boardname" class="track"></span>
+    <output id="feedback" aria-live="polite" class="feedback"></output>
+    <div id="overlay" class="overlay" hidden></div>
+  </section>
+  <footer class="foot"><span><b>DRAG</b> TO AIM <i>·</i> <b>RELEASE</b> TO SHOOT</span><span id="inventory">NO RELICS EQUIPPED</span></footer>
+</main>
+<script src="game.js" type="module"></script>
+</body>
+</html>
